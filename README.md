@@ -1,4 +1,4 @@
-# Evidence-based language model evaluation
+# Alt Text: data quality, factual verification and generation
 
 **Yuanzhe Ni** · Data quality, model adaptation and factual verification
 
@@ -14,7 +14,6 @@ I led a six-person capstone team at the University of Sydney, designed verificat
 | [R7 factual verifier](r7/) | Competing table interpretations, abstention and selective rereading | `python r7/check_results.py` |
 | [Qwen2.5-7B adaptation](qwen/) | Joint edits, residual correction and planning in PyTorch | `python qwen/check_operators.py` |
 | [Image Q&A prototype](prototype/) | Go context assembly, conversation boundaries and Vue accessibility | `cd prototype && go test ./...` |
-| [Scheduling tutorial](scheduling/) | Genetic search checked against an exhaustive solution | `python scheduling/ga_demo.py --seed 7` |
 
 ## What changed on the archived table benchmark?
 
@@ -26,10 +25,10 @@ The [full comparison](r7/) separates the earlier role-recovery improvement from 
 
 ## Try it without a GPU
 
-Use Python 3.10+ for the audit, archived arithmetic and scheduling example. Those three commands use the standard library. To exercise the actual first-read guard, install NumPy and Pillow 9.1+ and run `python r7/check_guard.py`. The Qwen operator checks use PyTorch 2.x on CPU. The Go tests require Go 1.25+ and no external services.
+Use Python 3.10+ for the audit and archived arithmetic. Both checks use the standard library. To exercise the actual first-read guard, install NumPy and Pillow 9.1+ and run `python r7/check_guard.py`. The Qwen operator checks use PyTorch 2.x on CPU. The Go tests require Go 1.25+ and no external services.
 
 Each project explains what the checks reproduce. The repository contains selected source, synthetic fixtures and aggregate counts. Model weights, customer records and private training traces stay outside the repository. The Go application and research verifier have separate execution paths.
 
 ## Attribution
 
-The data audit, verifier and application grew out of collaborative project work. The prototype excerpt retains its [original MIT notice](prototype/LICENSE). The scheduling exercise is an independent teaching example. Documentation, packaging, illustrations and additional checks were prepared with AI assistance. [File checksums](SHA256SUMS) cover this snapshot.
+The data audit, verifier and application grew out of collaborative project work. The prototype excerpt retains its [original MIT notice](prototype/LICENSE). Documentation, packaging, illustrations and additional checks were prepared with AI assistance. [File checksums](SHA256SUMS) cover this snapshot.
