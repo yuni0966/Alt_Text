@@ -1,0 +1,18 @@
+{
+  "archive_images": 50,
+  "archived_descriptions": 649,
+  "model_labels": 13,
+  "reviewed_descriptions": 640,
+  "descriptions_with_issue_records": 142,
+  "issue_records": 225,
+  "review_dispositions": {
+    "single_review_lead": 30,
+    "conditional_omission_candidate": 130,
+    "disputed_or_insufficient": 29,
+    "rejected_proposal": 21,
+    "format_adaptation_note": 3,
+    "delivery_candidate": 4,
+    "external_provenance_required": 1,
+    "ai_supported_conditional": 7
+  }
+}

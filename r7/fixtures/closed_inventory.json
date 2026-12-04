@@ -1,0 +1,11 @@
+{
+  "purpose": "Illustrative synthetic input assembled for a source-level smoke check; excluded from every reported metric.",
+  "claim": "For group north, after 0 links, price equals 34 units.",
+  "first_read": [
+    ["unit", "group", "link", "price", "weight"],
+    ["ash", "east", "oak", "34", "5"],
+    ["oak", "west", "elm", "48", "3"],
+    ["elm", "east", "fir", "20", "2"],
+    ["fir", "south", "ash", "16", "9"]
+  ]
+}

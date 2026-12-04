@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.env*
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+*.zip
+*.log
+private/
+outputs/
+.idea/
+.DS_Store

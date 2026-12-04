@@ -1,0 +1,32 @@
+{
+  "base_origin": "Qwen/Qwen2.5-7B-Instruct",
+  "base_revision": "16c174980d8a1492910551634b4969e69cdc2444",
+  "initialization": "fresh_from_unmerged_base",
+  "freeze_base": true,
+  "precision": "bf16",
+  "peft": "lora",
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ]
+  },
+  "adapter_names": {
+    "A": [
+      "a_reader",
+      "a_writer"
+    ],
+    "B": [
+      "b_writer"
+    ],
+    "C": [
+      "c_reader",
+      "c_writer"
+    ]
+  }
+}

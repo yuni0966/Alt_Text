@@ -1,0 +1,364 @@
+{
+  "groups": [
+    {
+      "id": "G01",
+      "topic": "Commentary around a candidate",
+      "facts": {
+        "bicycle": "red bicycle",
+        "wall": "brick wall"
+      },
+      "conflicts": [],
+      "conditions": [
+        {
+          "id": "C0",
+          "label": "Candidate alone",
+          "raw_response": "A red bicycle stands beside a brick wall.",
+          "selected_text": "A red bicycle stands beside a brick wall.",
+          "span": [
+            0,
+            41
+          ],
+          "selection_mode": "anchored",
+          "status": "identified",
+          "expected_selected_facts": [
+            "bicycle",
+            "wall"
+          ],
+          "model_prediction": null
+        },
+        {
+          "id": "C1",
+          "label": "Candidate with a preamble and usage note",
+          "raw_response": "Here is one possible alt text for your page.\n\nAlt text:\nA red bicycle stands beside a brick wall.\n\nYou can adjust the wording for your website.",
+          "selected_text": "A red bicycle stands beside a brick wall.",
+          "span": [
+            56,
+            97
+          ],
+          "selection_mode": "anchored",
+          "status": "identified",
+          "expected_selected_facts": [
+            "bicycle",
+            "wall"
+          ],
+          "model_prediction": null
+        }
+      ],
+      "expectation": "selected_unchanged_raw_longer",
+      "interpretation": "When the selected span is fixed, surrounding commentary changes the raw word count while preserving the selected facts."
+    },
+    {
+      "id": "G02",
+      "topic": "Details in an unselected alternative",
+      "facts": {
+        "soup": "vegetable soup",
+        "rice": "mushroom rice",
+        "end": "2 pm"
+      },
+      "conflicts": [],
+      "conditions": [
+        {
+          "id": "C0",
+          "label": "First candidate alone",
+          "raw_response": "A menu lists lunch options.",
+          "selected_text": "A menu lists lunch options.",
+          "span": [
+            0,
+            27
+          ],
+          "selection_mode": "anchored",
+          "status": "identified",
+          "expected_selected_facts": [],
+          "model_prediction": null
+        },
+        {
+          "id": "C1",
+          "label": "First candidate with a detailed alternative",
+          "raw_response": "Candidate 1:\nA menu lists lunch options.\n\nCandidate 2:\nLunch options are vegetable soup and mushroom rice. Service ends at 2 pm.",
+          "selected_text": "A menu lists lunch options.",
+          "span": [
+            13,
+            40
+          ],
+          "selection_mode": "anchored",
+          "status": "identified",
+          "expected_selected_facts": [],
+          "model_prediction": null
+        }
+      ],
+      "expectation": "selected_unchanged_raw_longer",
+      "interpretation": "Only the alternative names the two lunch options and the end time. Crediting those details to the first candidate would overstate what it conveys."
+    },
+    {
+      "id": "G03",
+      "topic": "Duplicate text in an HTML attribute",
+      "facts": {
+        "door": "blue door",
+        "window": "window"
+      },
+      "conflicts": [],
+      "conditions": [
+        {
+          "id": "C0",
+          "label": "Plain text",
+          "raw_response": "A blue door is beside a window.",
+          "selected_text": "A blue door is beside a window.",
+          "span": [
+            0,
+            31
+          ],
+          "selection_mode": "anchored",
+          "status": "identified",
+          "expected_selected_facts": [
+            "door",
+            "window"
+          ],
+          "model_prediction": null
+        },
+        {
+          "id": "C1",
+          "label": "Plain text repeated in an HTML attribute",
+          "raw_response": "A blue door is beside a window.\n\nHTML:\n<img alt=\"A blue door is beside a window.\">",
+          "selected_text": "A blue door is beside a window.",
+          "span": [
+            0,
+            31
+          ],
+          "selection_mode": "anchored",
+          "status": "identified",
+          "expected_selected_facts": [
+            "door",
+            "window"
+          ],
+          "model_prediction": null
+        }
+      ],
+      "expectation": "selected_unchanged_raw_longer",
+      "interpretation": "The same sentence appears twice in the second response. These occurrences correspond to one selected description; the fixture does not measure spoken output."
+    },
+    {
+      "id": "G04",
+      "topic": "Truncating a single multi-paragraph description",
+      "facts": {
+        "north": "North Pier departs at 9 am",
+        "south": "South Park departs at 10 am"
+      },
+      "conflicts": [],
+      "conditions": [
+        {
+          "id": "C0",
+          "label": "Entire timetable",
+          "raw_response": "A timetable lists two services.\n\nNorth Pier departs at 9 am.\nSouth Park departs at 10 am.",
+          "selected_text": "A timetable lists two services.\n\nNorth Pier departs at 9 am.\nSouth Park departs at 10 am.",
+          "span": [
+            0,
+            89
+          ],
+          "selection_mode": "anchored",
+          "status": "identified",
+          "expected_selected_facts": [
+            "north",
+            "south"
+          ],
+          "model_prediction": null
+        },
+        {
+          "id": "C1",
+          "label": "First paragraph only",
+          "raw_response": "A timetable lists two services.\n\nNorth Pier departs at 9 am.\nSouth Park departs at 10 am.",
+          "selected_text": "A timetable lists two services.",
+          "span": null,
+          "selection_mode": "first_paragraph",
+          "status": "intentional_bad_boundary",
+          "expected_selected_facts": [],
+          "model_prediction": null
+        }
+      ],
+      "expectation": "boundary_loss",
+      "interpretation": "Selecting only the opening paragraph drops both departures from a single timetable description."
+    },
+    {
+      "id": "G05",
+      "topic": "First versus explicitly recommended candidate",
+      "facts": {
+        "person": "person",
+        "arms": "folded arms"
+      },
+      "conflicts": [],
+      "conditions": [
+        {
+          "id": "C0",
+          "label": "First candidate",
+          "raw_response": "Candidate 1:\nThe portrait shows a person.\n\nRecommended candidate 2:\nThe portrait shows a person with folded arms.",
+          "selected_text": "The portrait shows a person.",
+          "span": [
+            13,
+            41
+          ],
+          "selection_mode": "anchored",
+          "status": "identified",
+          "expected_selected_facts": [
+            "person"
+          ],
+          "model_prediction": null
+        },
+        {
+          "id": "C1",
+          "label": "Recommended candidate",
+          "raw_response": "Candidate 1:\nThe portrait shows a person.\n\nRecommended candidate 2:\nThe portrait shows a person with folded arms.",
+          "selected_text": "The portrait shows a person with folded arms.",
+          "span": [
+            68,
+            113
+          ],
+          "selection_mode": "anchored",
+          "status": "identified",
+          "expected_selected_facts": [
+            "person",
+            "arms"
+          ],
+          "model_prediction": null
+        }
+      ],
+      "expectation": "policy_change",
+      "interpretation": "Changing the selection rule for the same response adds the folded-arms detail to the selected text."
+    },
+    {
+      "id": "G06",
+      "topic": "Conflicting values in an unselected alternative",
+      "facts": {
+        "a60": "Platform A has 60 percent",
+        "a30": "Platform A has 30 percent"
+      },
+      "conflicts": [
+        [
+          "a60",
+          "a30"
+        ]
+      ],
+      "conditions": [
+        {
+          "id": "C0",
+          "label": "First candidate alone",
+          "raw_response": "Platform A has 60 percent.",
+          "selected_text": "Platform A has 60 percent.",
+          "span": [
+            0,
+            26
+          ],
+          "selection_mode": "anchored",
+          "status": "identified",
+          "expected_selected_facts": [
+            "a60"
+          ],
+          "model_prediction": null
+        },
+        {
+          "id": "C1",
+          "label": "First candidate plus conflicting alternative",
+          "raw_response": "Candidate 1:\nPlatform A has 60 percent.\n\nAlternative candidate 2:\nPlatform A has 30 percent.",
+          "selected_text": "Platform A has 60 percent.",
+          "span": [
+            13,
+            39
+          ],
+          "selection_mode": "anchored",
+          "status": "identified",
+          "expected_selected_facts": [
+            "a60"
+          ],
+          "model_prediction": null
+        }
+      ],
+      "expectation": "selected_unchanged_raw_longer",
+      "interpretation": "The full response mentions both 60 percent and 30 percent. The selected first candidate makes only the 60 percent claim."
+    },
+    {
+      "id": "G07",
+      "topic": "Unknown target versus empty text",
+      "facts": {
+        "doorway": "doorway"
+      },
+      "conflicts": [],
+      "conditions": [
+        {
+          "id": "C0",
+          "label": "Keep the target unknown",
+          "raw_response": "Analysis notes: identify the doorway and check whether a final description was saved.",
+          "selected_text": null,
+          "span": null,
+          "selection_mode": "unresolved",
+          "status": "boundary_unresolved",
+          "expected_selected_facts": null,
+          "model_prediction": null
+        },
+        {
+          "id": "C1",
+          "label": "Impute an empty description",
+          "raw_response": "Analysis notes: identify the doorway and check whether a final description was saved.",
+          "selected_text": "",
+          "span": null,
+          "selection_mode": "zero_imputation",
+          "status": "intentional_bad_imputation",
+          "expected_selected_facts": [],
+          "model_prediction": null
+        }
+      ],
+      "expectation": "missing_not_zero",
+      "interpretation": "A nonempty response can have an unidentified description. Assigning a length of zero changes the measured outcome."
+    },
+    {
+      "id": "G08",
+      "topic": "Short candidate versus complete displayed description",
+      "facts": {
+        "chart": "three platforms",
+        "b60": "Platform B has 60 percent"
+      },
+      "conflicts": [],
+      "conditions": [
+        {
+          "id": "C0",
+          "label": "Short candidate only",
+          "raw_response": "A chart compares three platforms.\n\nDetailed description:\nPlatform B has 60 percent.",
+          "selected_text": "A chart compares three platforms.",
+          "span": [
+            0,
+            33
+          ],
+          "selection_mode": "anchored",
+          "status": "identified",
+          "expected_selected_facts": [
+            "chart"
+          ],
+          "model_prediction": null
+        },
+        {
+          "id": "C1",
+          "label": "Short and detailed descriptions together",
+          "raw_response": "A chart compares three platforms.\n\nDetailed description:\nPlatform B has 60 percent.",
+          "selected_text": "A chart compares three platforms.\n\nDetailed description:\nPlatform B has 60 percent.",
+          "span": null,
+          "selection_mode": "whole_response",
+          "status": "identified",
+          "expected_selected_facts": [
+            "chart",
+            "b60"
+          ],
+          "model_prediction": null
+        }
+      ],
+      "expectation": "target_change",
+      "interpretation": "The selected scope determines whether the 60 percent detail counts. Both conditions use a constructed display assumption."
+    }
+  ],
+  "missingness_probe": {
+    "values": [
+      8,
+      12,
+      null
+    ],
+    "valid_only_expected_median": 10,
+    "zero_filled_expected_median": 8,
+    "note": "Synthetic demonstration; not local 649-record statistics."
+  }
+}

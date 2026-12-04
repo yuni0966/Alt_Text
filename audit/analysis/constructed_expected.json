@@ -1,0 +1,483 @@
+{
+  "groups": [
+    {
+      "group": "G01",
+      "expectation": "selected_unchanged_raw_longer",
+      "passed": true
+    },
+    {
+      "group": "G02",
+      "expectation": "selected_unchanged_raw_longer",
+      "passed": true
+    },
+    {
+      "group": "G03",
+      "expectation": "selected_unchanged_raw_longer",
+      "passed": true
+    },
+    {
+      "group": "G04",
+      "expectation": "boundary_loss",
+      "passed": true
+    },
+    {
+      "group": "G05",
+      "expectation": "policy_change",
+      "passed": true
+    },
+    {
+      "group": "G06",
+      "expectation": "selected_unchanged_raw_longer",
+      "passed": true
+    },
+    {
+      "group": "G07",
+      "expectation": "missing_not_zero",
+      "passed": true
+    },
+    {
+      "group": "G08",
+      "expectation": "target_change",
+      "passed": true
+    }
+  ],
+  "results": [
+    {
+      "id": "G01_C0",
+      "group": "G01",
+      "condition": "C0",
+      "label": "Candidate alone",
+      "selection_mode": "anchored",
+      "status": "identified",
+      "raw_words": 8,
+      "selected_words": 8,
+      "raw_facts": [
+        "bicycle",
+        "wall"
+      ],
+      "selected_facts": [
+        "bicycle",
+        "wall"
+      ],
+      "raw_conflicts": [],
+      "selected_conflicts": [],
+      "expected_selected_facts": [
+        "bicycle",
+        "wall"
+      ],
+      "facts_agree": true,
+      "raw_sha256": "6e4a6ad8bd14885eb74650b85619b88d33142239b03b54495441ae85ddab446a",
+      "selected_sha256": "6e4a6ad8bd14885eb74650b85619b88d33142239b03b54495441ae85ddab446a",
+      "selected_text_occurrences": 1,
+      "model_prediction": null
+    },
+    {
+      "id": "G01_C1",
+      "group": "G01",
+      "condition": "C1",
+      "label": "Candidate with a preamble and usage note",
+      "selection_mode": "anchored",
+      "status": "identified",
+      "raw_words": 27,
+      "selected_words": 8,
+      "raw_facts": [
+        "bicycle",
+        "wall"
+      ],
+      "selected_facts": [
+        "bicycle",
+        "wall"
+      ],
+      "raw_conflicts": [],
+      "selected_conflicts": [],
+      "expected_selected_facts": [
+        "bicycle",
+        "wall"
+      ],
+      "facts_agree": true,
+      "raw_sha256": "a41933819df1455ffbec344e572fb18ba34e0254fa52512420b26f235735e585",
+      "selected_sha256": "6e4a6ad8bd14885eb74650b85619b88d33142239b03b54495441ae85ddab446a",
+      "selected_text_occurrences": 1,
+      "model_prediction": null
+    },
+    {
+      "id": "G02_C0",
+      "group": "G02",
+      "condition": "C0",
+      "label": "First candidate alone",
+      "selection_mode": "anchored",
+      "status": "identified",
+      "raw_words": 5,
+      "selected_words": 5,
+      "raw_facts": [],
+      "selected_facts": [],
+      "raw_conflicts": [],
+      "selected_conflicts": [],
+      "expected_selected_facts": [],
+      "facts_agree": true,
+      "raw_sha256": "53b2129b829e185181c970a128a676278e214f0446c85ec769a1d80c75b5a408",
+      "selected_sha256": "53b2129b829e185181c970a128a676278e214f0446c85ec769a1d80c75b5a408",
+      "selected_text_occurrences": 1,
+      "model_prediction": null
+    },
+    {
+      "id": "G02_C1",
+      "group": "G02",
+      "condition": "C1",
+      "label": "First candidate with a detailed alternative",
+      "selection_mode": "anchored",
+      "status": "identified",
+      "raw_words": 22,
+      "selected_words": 5,
+      "raw_facts": [
+        "soup",
+        "rice",
+        "end"
+      ],
+      "selected_facts": [],
+      "raw_conflicts": [],
+      "selected_conflicts": [],
+      "expected_selected_facts": [],
+      "facts_agree": true,
+      "raw_sha256": "95c2d93c9c72d7aa9204b70107be7273b615d12721dc400adfd0af5ead2a2857",
+      "selected_sha256": "53b2129b829e185181c970a128a676278e214f0446c85ec769a1d80c75b5a408",
+      "selected_text_occurrences": 1,
+      "model_prediction": null
+    },
+    {
+      "id": "G03_C0",
+      "group": "G03",
+      "condition": "C0",
+      "label": "Plain text",
+      "selection_mode": "anchored",
+      "status": "identified",
+      "raw_words": 7,
+      "selected_words": 7,
+      "raw_facts": [
+        "door",
+        "window"
+      ],
+      "selected_facts": [
+        "door",
+        "window"
+      ],
+      "raw_conflicts": [],
+      "selected_conflicts": [],
+      "expected_selected_facts": [
+        "door",
+        "window"
+      ],
+      "facts_agree": true,
+      "raw_sha256": "3ef17bf85da2b1d8842a285d3da1a4cb7323ceb84dd8b6af1051d2d32de89002",
+      "selected_sha256": "3ef17bf85da2b1d8842a285d3da1a4cb7323ceb84dd8b6af1051d2d32de89002",
+      "selected_text_occurrences": 1,
+      "model_prediction": null
+    },
+    {
+      "id": "G03_C1",
+      "group": "G03",
+      "condition": "C1",
+      "label": "Plain text repeated in an HTML attribute",
+      "selection_mode": "anchored",
+      "status": "identified",
+      "raw_words": 17,
+      "selected_words": 7,
+      "raw_facts": [
+        "door",
+        "window"
+      ],
+      "selected_facts": [
+        "door",
+        "window"
+      ],
+      "raw_conflicts": [],
+      "selected_conflicts": [],
+      "expected_selected_facts": [
+        "door",
+        "window"
+      ],
+      "facts_agree": true,
+      "raw_sha256": "1215872f53c42e2753d833c9dbee97fcc44d397ed988ce0d1bb750d717ec32d1",
+      "selected_sha256": "3ef17bf85da2b1d8842a285d3da1a4cb7323ceb84dd8b6af1051d2d32de89002",
+      "selected_text_occurrences": 2,
+      "model_prediction": null
+    },
+    {
+      "id": "G04_C0",
+      "group": "G04",
+      "condition": "C0",
+      "label": "Entire timetable",
+      "selection_mode": "anchored",
+      "status": "identified",
+      "raw_words": 17,
+      "selected_words": 17,
+      "raw_facts": [
+        "north",
+        "south"
+      ],
+      "selected_facts": [
+        "north",
+        "south"
+      ],
+      "raw_conflicts": [],
+      "selected_conflicts": [],
+      "expected_selected_facts": [
+        "north",
+        "south"
+      ],
+      "facts_agree": true,
+      "raw_sha256": "b669ac65eeabea7f9726866ec02b41a09cf4ab88ed4011a822cf9704cf5a467b",
+      "selected_sha256": "b669ac65eeabea7f9726866ec02b41a09cf4ab88ed4011a822cf9704cf5a467b",
+      "selected_text_occurrences": 1,
+      "model_prediction": null
+    },
+    {
+      "id": "G04_C1",
+      "group": "G04",
+      "condition": "C1",
+      "label": "First paragraph only",
+      "selection_mode": "first_paragraph",
+      "status": "intentional_bad_boundary",
+      "raw_words": 17,
+      "selected_words": 5,
+      "raw_facts": [
+        "north",
+        "south"
+      ],
+      "selected_facts": [],
+      "raw_conflicts": [],
+      "selected_conflicts": [],
+      "expected_selected_facts": [],
+      "facts_agree": true,
+      "raw_sha256": "b669ac65eeabea7f9726866ec02b41a09cf4ab88ed4011a822cf9704cf5a467b",
+      "selected_sha256": "0bc475803f476d24ac0ed16d2170a55f7cfe640e7d5d03813039b71f647e5f12",
+      "selected_text_occurrences": 1,
+      "model_prediction": null
+    },
+    {
+      "id": "G05_C0",
+      "group": "G05",
+      "condition": "C0",
+      "label": "First candidate",
+      "selection_mode": "anchored",
+      "status": "identified",
+      "raw_words": 18,
+      "selected_words": 5,
+      "raw_facts": [
+        "person",
+        "arms"
+      ],
+      "selected_facts": [
+        "person"
+      ],
+      "raw_conflicts": [],
+      "selected_conflicts": [],
+      "expected_selected_facts": [
+        "person"
+      ],
+      "facts_agree": true,
+      "raw_sha256": "87e6f5b82ee033c4370bc1b27e47dbceb41d8e418ea545a1351ad6406fdbb59e",
+      "selected_sha256": "d288a9ba63f6bc97ac81e9bb36a7a144df032b2e8c166db95f6c3890d7676256",
+      "selected_text_occurrences": 1,
+      "model_prediction": null
+    },
+    {
+      "id": "G05_C1",
+      "group": "G05",
+      "condition": "C1",
+      "label": "Recommended candidate",
+      "selection_mode": "anchored",
+      "status": "identified",
+      "raw_words": 18,
+      "selected_words": 8,
+      "raw_facts": [
+        "person",
+        "arms"
+      ],
+      "selected_facts": [
+        "person",
+        "arms"
+      ],
+      "raw_conflicts": [],
+      "selected_conflicts": [],
+      "expected_selected_facts": [
+        "person",
+        "arms"
+      ],
+      "facts_agree": true,
+      "raw_sha256": "87e6f5b82ee033c4370bc1b27e47dbceb41d8e418ea545a1351ad6406fdbb59e",
+      "selected_sha256": "7c220495308659f65d157e2f6765a4d0df7315005c366312585f593fdfa2a2d8",
+      "selected_text_occurrences": 1,
+      "model_prediction": null
+    },
+    {
+      "id": "G06_C0",
+      "group": "G06",
+      "condition": "C0",
+      "label": "First candidate alone",
+      "selection_mode": "anchored",
+      "status": "identified",
+      "raw_words": 5,
+      "selected_words": 5,
+      "raw_facts": [
+        "a60"
+      ],
+      "selected_facts": [
+        "a60"
+      ],
+      "raw_conflicts": [],
+      "selected_conflicts": [],
+      "expected_selected_facts": [
+        "a60"
+      ],
+      "facts_agree": true,
+      "raw_sha256": "6e01e411c08661de210bfaaf0439231de6aaa21daf29d5724515d62cd50cf37d",
+      "selected_sha256": "6e01e411c08661de210bfaaf0439231de6aaa21daf29d5724515d62cd50cf37d",
+      "selected_text_occurrences": 1,
+      "model_prediction": null
+    },
+    {
+      "id": "G06_C1",
+      "group": "G06",
+      "condition": "C1",
+      "label": "First candidate plus conflicting alternative",
+      "selection_mode": "anchored",
+      "status": "identified",
+      "raw_words": 15,
+      "selected_words": 5,
+      "raw_facts": [
+        "a60",
+        "a30"
+      ],
+      "selected_facts": [
+        "a60"
+      ],
+      "raw_conflicts": [
+        [
+          "a60",
+          "a30"
+        ]
+      ],
+      "selected_conflicts": [],
+      "expected_selected_facts": [
+        "a60"
+      ],
+      "facts_agree": true,
+      "raw_sha256": "5a0d07016b4eef98d0356a2af7fcefb2e6da18e8656e1f44fcad35305fa9c744",
+      "selected_sha256": "6e01e411c08661de210bfaaf0439231de6aaa21daf29d5724515d62cd50cf37d",
+      "selected_text_occurrences": 1,
+      "model_prediction": null
+    },
+    {
+      "id": "G07_C0",
+      "group": "G07",
+      "condition": "C0",
+      "label": "Keep the target unknown",
+      "selection_mode": "unresolved",
+      "status": "boundary_unresolved",
+      "raw_words": 13,
+      "selected_words": null,
+      "raw_facts": [
+        "doorway"
+      ],
+      "selected_facts": null,
+      "raw_conflicts": [],
+      "selected_conflicts": null,
+      "expected_selected_facts": null,
+      "facts_agree": true,
+      "raw_sha256": "fc6e893dc649da6d73ab78fb23cff0fb26ee68abfce2ae500d2a107c59125ff7",
+      "selected_sha256": null,
+      "selected_text_occurrences": null,
+      "model_prediction": null
+    },
+    {
+      "id": "G07_C1",
+      "group": "G07",
+      "condition": "C1",
+      "label": "Impute an empty description",
+      "selection_mode": "zero_imputation",
+      "status": "intentional_bad_imputation",
+      "raw_words": 13,
+      "selected_words": 0,
+      "raw_facts": [
+        "doorway"
+      ],
+      "selected_facts": [],
+      "raw_conflicts": [],
+      "selected_conflicts": [],
+      "expected_selected_facts": [],
+      "facts_agree": true,
+      "raw_sha256": "fc6e893dc649da6d73ab78fb23cff0fb26ee68abfce2ae500d2a107c59125ff7",
+      "selected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "selected_text_occurrences": null,
+      "model_prediction": null
+    },
+    {
+      "id": "G08_C0",
+      "group": "G08",
+      "condition": "C0",
+      "label": "Short candidate only",
+      "selection_mode": "anchored",
+      "status": "identified",
+      "raw_words": 12,
+      "selected_words": 5,
+      "raw_facts": [
+        "chart",
+        "b60"
+      ],
+      "selected_facts": [
+        "chart"
+      ],
+      "raw_conflicts": [],
+      "selected_conflicts": [],
+      "expected_selected_facts": [
+        "chart"
+      ],
+      "facts_agree": true,
+      "raw_sha256": "bd3443ebc5d7bcfb40b079ed32cf70206835eb04a6b6b0f922444cadbef0e0e1",
+      "selected_sha256": "49fbbc0cfe68b80f9b41b30b7c90f3b776a6208d3e9443ae5dead77d5143e816",
+      "selected_text_occurrences": 1,
+      "model_prediction": null
+    },
+    {
+      "id": "G08_C1",
+      "group": "G08",
+      "condition": "C1",
+      "label": "Short and detailed descriptions together",
+      "selection_mode": "whole_response",
+      "status": "identified",
+      "raw_words": 12,
+      "selected_words": 12,
+      "raw_facts": [
+        "chart",
+        "b60"
+      ],
+      "selected_facts": [
+        "chart",
+        "b60"
+      ],
+      "raw_conflicts": [],
+      "selected_conflicts": [],
+      "expected_selected_facts": [
+        "chart",
+        "b60"
+      ],
+      "facts_agree": true,
+      "raw_sha256": "bd3443ebc5d7bcfb40b079ed32cf70206835eb04a6b6b0f922444cadbef0e0e1",
+      "selected_sha256": "bd3443ebc5d7bcfb40b079ed32cf70206835eb04a6b6b0f922444cadbef0e0e1",
+      "selected_text_occurrences": 1,
+      "model_prediction": null
+    }
+  ],
+  "missingness": {
+    "values": [
+      8,
+      12,
+      null
+    ],
+    "valid_n": 2,
+    "valid_median": 10.0,
+    "zero_filled_n": 3,
+    "zero_filled_median": 8
+  }
+}
