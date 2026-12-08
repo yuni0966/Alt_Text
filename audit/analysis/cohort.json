@@ -1,0 +1,41 @@
+{
+  "records": 649,
+  "images": 50,
+  "model_labels": 13,
+  "complete_images": 49,
+  "extraction": {
+    "single_candidate": 379,
+    "ambiguous_boundary": 201,
+    "multiple_candidates": 69
+  },
+  "mutually_exclusive_cohorts": {
+    "matched": 436,
+    "neither": 190,
+    "first_only": 14,
+    "excluded_by_review": 8,
+    "preferred_only": 1
+  },
+  "word_counts": {
+    "whole_reply": {
+      "q1": 28.75,
+      "median": 51.0,
+      "q3": 93.0
+    },
+    "first": {
+      "q1": 22.75,
+      "median": 32.5,
+      "q3": 49.0
+    },
+    "recommended_or_first": {
+      "q1": 23.0,
+      "median": 33.0,
+      "q3": 49.0
+    }
+  },
+  "paired_whole_minus_first": {
+    "median": 0.0,
+    "positive": 188,
+    "zero": 248,
+    "negative": 0
+  }
+}

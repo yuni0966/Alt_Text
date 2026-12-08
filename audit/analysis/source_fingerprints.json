@@ -1,0 +1,13 @@
+{
+  "649_anonymous_statistical_records.json": "a39d80d2eb9d692a66277a509caa55b093b2891ed9cc14cb654e7fa794c3af67",
+  "M03_lightweight_test_results_2026-11-01.json": "3c7d8e1cea24573114c19494b0a46a673fc30664c3569b91f509fcbb93b4e9af",
+  "M04_lightweight_test_results_2026-11-01.json": "f75e7f9ed792adfb1ddda620c8c97eae76611e90e51961fa1b5ef8d17ebb00f5",
+  "M08_lightweight_check_results_2026-11-01.json": "881812cb82b3bf0bdc9f4f150b9675b58a2a84b7697b6bce1e22b3ff93dde1c6",
+  "run_m03_tests.py": "c588742f3a9530de833ae23e10bfaeadff926b184e320f2c2a597da3c35f4e5d",
+  "run_m04_tests.py": "6708b8d84183752f22cce726c9f36ad70863f33bf9e90df51996e67d6ef1ed10",
+  "run_m08_checks.py": "3e1ea2c05779b0328ea222076c223114d2d4e9b5eee519e64cc5a20941c145e5",
+  "M02_lightweight_test_results_2026-11-01.json": "c8f18ee6280096d81f2fdbfb6a76bcb69f76803d071489d0f15eb7a35bfc03f9",
+  "run_m02_tests.py": "82e664397f0977dd138132a2054ec39256e1f280baf24b357df401002e0d77e3",
+  "M02_test_materials_and_protocol_2026-11-01.json": "132f66856a0546831619d572c2180bdf340ace909831967e62793de6eacddf67",
+  "M04_test_materials_and_protocol_2026-11-01.json": "8d42b500aeacb438d0b1fe78de277c04e097bc74cc85790392a8f48dae77fb19"
+}

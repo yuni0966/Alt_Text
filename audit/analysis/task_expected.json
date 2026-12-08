@@ -1,0 +1,266 @@
+[
+  {
+    "id": "G01_T1_C0",
+    "compatible_world_count": 2,
+    "possible_answers": [
+      [
+        "A"
+      ]
+    ],
+    "computed_sufficient": true
+  },
+  {
+    "id": "G01_T2_C0",
+    "compatible_world_count": 2,
+    "possible_answers": [
+      [
+        50
+      ],
+      [
+        60
+      ]
+    ],
+    "computed_sufficient": false
+  },
+  {
+    "id": "G01_T1_C1",
+    "compatible_world_count": 1,
+    "possible_answers": [
+      [
+        "A"
+      ]
+    ],
+    "computed_sufficient": true
+  },
+  {
+    "id": "G01_T2_C1",
+    "compatible_world_count": 1,
+    "possible_answers": [
+      [
+        60
+      ]
+    ],
+    "computed_sufficient": true
+  },
+  {
+    "id": "G02_T1_C0",
+    "compatible_world_count": 2,
+    "possible_answers": [
+      [
+        "Friday"
+      ]
+    ],
+    "computed_sufficient": true
+  },
+  {
+    "id": "G02_T2_C0",
+    "compatible_world_count": 2,
+    "possible_answers": [
+      [
+        "14:00"
+      ],
+      [
+        "15:00"
+      ]
+    ],
+    "computed_sufficient": false
+  },
+  {
+    "id": "G02_T1_C1",
+    "compatible_world_count": 1,
+    "possible_answers": [
+      [
+        "Friday"
+      ]
+    ],
+    "computed_sufficient": true
+  },
+  {
+    "id": "G02_T2_C1",
+    "compatible_world_count": 1,
+    "possible_answers": [
+      [
+        "14:00"
+      ]
+    ],
+    "computed_sufficient": true
+  },
+  {
+    "id": "G03_T1_C0",
+    "compatible_world_count": 2,
+    "possible_answers": [
+      [
+        "Harbour Light",
+        "Mira Lin"
+      ]
+    ],
+    "computed_sufficient": true
+  },
+  {
+    "id": "G03_T2_C0",
+    "compatible_world_count": 2,
+    "possible_answers": [
+      [
+        "lower left"
+      ],
+      [
+        "lower right"
+      ]
+    ],
+    "computed_sufficient": false
+  },
+  {
+    "id": "G03_T1_C1",
+    "compatible_world_count": 1,
+    "possible_answers": [
+      [
+        "Harbour Light",
+        "Mira Lin"
+      ]
+    ],
+    "computed_sufficient": true
+  },
+  {
+    "id": "G03_T2_C1",
+    "compatible_world_count": 1,
+    "possible_answers": [
+      [
+        "lower left"
+      ]
+    ],
+    "computed_sufficient": true
+  },
+  {
+    "id": "G04_T1_C0",
+    "compatible_world_count": 4,
+    "possible_answers": [
+      [
+        "rainy"
+      ]
+    ],
+    "computed_sufficient": true
+  },
+  {
+    "id": "G04_T2_C0",
+    "compatible_world_count": 4,
+    "possible_answers": [
+      [
+        "Wednesday"
+      ]
+    ],
+    "computed_sufficient": true
+  },
+  {
+    "id": "G04_T1_C1",
+    "compatible_world_count": 1,
+    "possible_answers": [
+      [
+        "rainy"
+      ]
+    ],
+    "computed_sufficient": true
+  },
+  {
+    "id": "G04_T2_C1",
+    "compatible_world_count": 1,
+    "possible_answers": [
+      [
+        "Wednesday"
+      ]
+    ],
+    "computed_sufficient": true
+  },
+  {
+    "id": "G05_T1_C0",
+    "compatible_world_count": 12,
+    "possible_answers": [
+      true
+    ],
+    "computed_sufficient": true
+  },
+  {
+    "id": "G05_T2_C0",
+    "compatible_world_count": 12,
+    "possible_answers": [
+      [
+        20
+      ],
+      [
+        30
+      ],
+      [
+        40
+      ]
+    ],
+    "computed_sufficient": false
+  },
+  {
+    "id": "G05_T1_C1",
+    "compatible_world_count": 3,
+    "possible_answers": [
+      true
+    ],
+    "computed_sufficient": true
+  },
+  {
+    "id": "G05_T2_C1",
+    "compatible_world_count": 3,
+    "possible_answers": [
+      [
+        20
+      ],
+      [
+        30
+      ],
+      [
+        40
+      ]
+    ],
+    "computed_sufficient": false
+  },
+  {
+    "id": "G06_T1_C0",
+    "compatible_world_count": 4,
+    "possible_answers": [
+      [
+        "North Pier",
+        "South Park"
+      ]
+    ],
+    "computed_sufficient": true
+  },
+  {
+    "id": "G06_T2_C0",
+    "compatible_world_count": 4,
+    "possible_answers": [
+      [
+        "09:10"
+      ],
+      [
+        "09:40"
+      ]
+    ],
+    "computed_sufficient": false
+  },
+  {
+    "id": "G06_T1_C1",
+    "compatible_world_count": 1,
+    "possible_answers": [
+      [
+        "North Pier",
+        "South Park"
+      ]
+    ],
+    "computed_sufficient": true
+  },
+  {
+    "id": "G06_T2_C1",
+    "compatible_world_count": 1,
+    "possible_answers": [
+      [
+        "09:10"
+      ]
+    ],
+    "computed_sufficient": true
+  }
+]

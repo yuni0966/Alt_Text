@@ -1,0 +1,11 @@
+{
+  "score_rows": 1655,
+  "units": 975,
+  "score_rows_per_unit": {
+    "1": 571,
+    "2": 266,
+    "4": 138
+  },
+  "unit_framework_pairs": 1517,
+  "extra_same_framework_history_rows": 138
+}

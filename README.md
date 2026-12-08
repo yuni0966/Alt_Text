@@ -10,10 +10,14 @@ I led a six-person capstone team at the University of Sydney, designed verificat
 
 | Project | What to inspect | Run locally |
 |---|---|---|
-| [Data quality audit](audit/) | How extracting a different candidate changes the measurement | `python audit/check_targets.py` |
+| [Data quality audit](audit/) | Response cleaning, task sufficiency and factual errors that overlap scores miss | `python audit/check_targets.py` |
 | [R7 factual verifier](r7/) | Competing table interpretations, abstention and selective rereading | `python r7/check_results.py` |
 | [Qwen2.5-7B adaptation](qwen/) | Joint edits, residual correction and planning in PyTorch | `python qwen/check_operators.py` |
 | [Image Q&A prototype](prototype/) | Go context assembly, conversation boundaries and Vue accessibility | `cd prototype && go test ./...` |
+
+## What did the data audit find?
+
+Across 436 matched responses the median length fell from 51 to 32.5 words when measuring the first description. Yet 248 responses had unchanged lengths. The [audit report](audit/FINDINGS.md) explains the paired comparison, traces 1,655 historical score rows to 975 evaluation units and includes runnable tests of task sufficiency, relation swaps and evidence conflicts.
 
 ## What changed on the archived table benchmark?
 

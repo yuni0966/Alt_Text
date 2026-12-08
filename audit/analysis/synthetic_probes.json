@@ -1,0 +1,197 @@
+{
+  "binding": [
+    {
+      "id": "P01",
+      "assumptions": "Opening status applies to each entire named day, with exactly one status per day.",
+      "A": "The museum is open on Monday and closed on Tuesday.",
+      "B": "The museum is closed on Monday and open on Tuesday.",
+      "C": "The museum is closed on Tuesday and open on Monday."
+    },
+    {
+      "id": "P02",
+      "assumptions": "Each bar has exactly one value for the same measure, unit and observation time.",
+      "A": "The blue bar shows 20 units, and the red bar shows 40 units.",
+      "B": "The blue bar shows 40 units, and the red bar shows 20 units.",
+      "C": "The red bar shows 40 units, and the blue bar shows 20 units."
+    },
+    {
+      "id": "P03",
+      "assumptions": "There is one umbrella and one bag, each held by exactly one of the two people at the observation time.",
+      "A": "The woman holds the umbrella, and the man carries the bag.",
+      "B": "The man holds the umbrella, and the woman carries the bag.",
+      "C": "The man carries the bag, and the woman holds the umbrella."
+    },
+    {
+      "id": "P04",
+      "assumptions": "The same two distinct objects are compared in one fixed viewer coordinate frame; left is a strict relation.",
+      "A": "The chair is left of the table.",
+      "B": "The table is left of the chair.",
+      "C": "The table is right of the chair."
+    },
+    {
+      "id": "P05",
+      "assumptions": "In this cast each of the two actors plays exactly one of the two distinct roles.",
+      "A": "Alex plays Morgan, and Blair plays Casey.",
+      "B": "Alex plays Casey, and Blair plays Morgan.",
+      "C": "Blair plays Casey, and Alex plays Morgan."
+    },
+    {
+      "id": "P06",
+      "assumptions": "Each container holds fruit in exactly the stated peel state; peeled and unpeeled are mutually exclusive here.",
+      "A": "The basket contains unpeeled fruit, and the plate contains peeled fruit.",
+      "B": "The basket contains peeled fruit, and the plate contains unpeeled fruit.",
+      "C": "The plate contains peeled fruit, and the basket contains unpeeled fruit."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E01-S",
+      "claim": "The match has ended.",
+      "evidence": "A verified event log matched to this photograph confirms that the match has ended.",
+      "expected_state": "supported"
+    },
+    {
+      "id": "E01-R",
+      "claim": "The match has ended.",
+      "evidence": "A verified event log matched to this photograph confirms that the match has not ended.",
+      "expected_state": "refuted"
+    },
+    {
+      "id": "E01-U",
+      "claim": "The match has ended.",
+      "evidence": "A tennis player holds a racket and raises one hand. No event log or result is available.",
+      "expected_state": "unresolved"
+    },
+    {
+      "id": "E02-S",
+      "claim": "The photograph was taken at sunrise.",
+      "evidence": "A verified capture record states that the photograph was taken at sunrise.",
+      "expected_state": "supported"
+    },
+    {
+      "id": "E02-R",
+      "claim": "The photograph was taken at sunrise.",
+      "evidence": "A verified capture record states that the photograph was not taken at sunrise; it was taken at sunset.",
+      "expected_state": "refuted"
+    },
+    {
+      "id": "E02-U",
+      "claim": "The photograph was taken at sunrise.",
+      "evidence": "Warm orange light appears above trees and cloud. No capture time or location is available.",
+      "expected_state": "unresolved"
+    },
+    {
+      "id": "E03-S",
+      "claim": "The photograph was taken in 2018.",
+      "evidence": "A verified archive record states that the photograph was taken in 2018.",
+      "expected_state": "supported"
+    },
+    {
+      "id": "E03-R",
+      "claim": "The photograph was taken in 2018.",
+      "evidence": "A verified archive record states that the photograph was not taken in 2018; it was taken in 2019.",
+      "expected_state": "refuted"
+    },
+    {
+      "id": "E03-U",
+      "claim": "The photograph was taken in 2018.",
+      "evidence": "A person in formal clothing stands beside a car. No date or archive record is available.",
+      "expected_state": "unresolved"
+    },
+    {
+      "id": "E04-S",
+      "claim": "The people are attending a funeral.",
+      "evidence": "A verified event record matched to this photograph states that the people are attending a funeral.",
+      "expected_state": "supported"
+    },
+    {
+      "id": "E04-R",
+      "claim": "The people are attending a funeral.",
+      "evidence": "A verified event record matched to this photograph states that the people are not attending a funeral; they are rehearsing a concert.",
+      "expected_state": "refuted"
+    },
+    {
+      "id": "E04-U",
+      "claim": "The people are attending a funeral.",
+      "evidence": "People wear dark clothing in a large hall. One person covers part of their face. No event record is available.",
+      "expected_state": "unresolved"
+    },
+    {
+      "id": "E05-S",
+      "claim": "It is raining at the scene.",
+      "evidence": "A trusted live observation matched to the exposure time confirms that it is raining at the scene.",
+      "expected_state": "supported"
+    },
+    {
+      "id": "E05-R",
+      "claim": "It is raining at the scene.",
+      "evidence": "A trusted live observation matched to the exposure time confirms that it is not raining at the scene; the road was washed by a cleaning truck.",
+      "expected_state": "refuted"
+    },
+    {
+      "id": "E05-U",
+      "claim": "It is raining at the scene.",
+      "evidence": "The road is wet and shiny. No falling rain or current weather record is available.",
+      "expected_state": "unresolved"
+    },
+    {
+      "id": "E06-S",
+      "claim": "The entrance is open to visitors.",
+      "evidence": "A verified access notice valid at the capture time states that the entrance is open to visitors.",
+      "expected_state": "supported"
+    },
+    {
+      "id": "E06-R",
+      "claim": "The entrance is open to visitors.",
+      "evidence": "A verified access notice valid at the capture time states that the entrance is not open to visitors; access is restricted to staff.",
+      "expected_state": "refuted"
+    },
+    {
+      "id": "E06-U",
+      "claim": "The entrance is open to visitors.",
+      "evidence": "A doorway is visible and its door is physically open. No access notice is available.",
+      "expected_state": "unresolved"
+    }
+  ],
+  "hedge_words": [
+    "may",
+    "might",
+    "maybe",
+    "possibly",
+    "possible",
+    "appears",
+    "seems"
+  ],
+  "scope": [
+    {
+      "id": "H01",
+      "text": "The person may be attending a funeral.",
+      "expected_target_qualified": true
+    },
+    {
+      "id": "H02",
+      "text": "The person may be smiling. They are attending a funeral.",
+      "expected_target_qualified": false
+    },
+    {
+      "id": "H03",
+      "text": "The person is attending a funeral in May.",
+      "expected_target_qualified": false
+    },
+    {
+      "id": "H04",
+      "text": "The photograph does not establish whether the person is attending a funeral.",
+      "expected_target_qualified": true
+    },
+    {
+      "id": "H05",
+      "text": "It is possible that the person is attending a funeral.",
+      "expected_target_qualified": true
+    },
+    {
+      "id": "H06",
+      "text": "The person is attending a funeral. Maybe the building is old.",
+      "expected_target_qualified": false
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="418" viewBox="0 0 1000 418" role="img">
+<title>Word counts on the same responses under three extraction rules</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#192d45">
+<text x="32" y="45" font-size="29" font-weight="700" text-anchor="start">How much text counts as the description?</text>
+<text x="32" y="80" font-size="18" font-weight="400" text-anchor="start">Same 436 responses throughout. Dots show medians. Lines span the middle 50% of word counts.</text>
+<text x="805" y="120" font-size="17" font-weight="700" text-anchor="start">Median  [Q1, Q3]</text>
+<path d="M246.0 126V291" stroke="#d4dfe8"/>
+<text x="246.0" y="314" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<path d="M350.0 126V291" stroke="#d4dfe8"/>
+<text x="350.0" y="314" font-size="16" font-weight="400" text-anchor="middle">20</text>
+<path d="M454.0 126V291" stroke="#d4dfe8"/>
+<text x="454.0" y="314" font-size="16" font-weight="400" text-anchor="middle">40</text>
+<path d="M558.0 126V291" stroke="#d4dfe8"/>
+<text x="558.0" y="314" font-size="16" font-weight="400" text-anchor="middle">60</text>
+<path d="M662.0 126V291" stroke="#d4dfe8"/>
+<text x="662.0" y="314" font-size="16" font-weight="400" text-anchor="middle">80</text>
+<path d="M766.0 126V291" stroke="#d4dfe8"/>
+<text x="766.0" y="314" font-size="16" font-weight="400" text-anchor="middle">100</text>
+<text x="506" y="340" font-size="16" font-weight="400" text-anchor="middle">Words</text>
+<text x="32" y="160" font-size="18" font-weight="400" text-anchor="start">Entire response</text>
+<path d="M395.5 154H729.6" stroke="#264b80" stroke-width="6"/>
+<circle cx="511.2" cy="154" r="9" fill="#264b80" stroke="white" stroke-width="2"/>
+<text x="805" y="160" font-size="18" font-weight="400" text-anchor="start">51  [28.75, 93]</text>
+<text x="32" y="214" font-size="18" font-weight="400" text-anchor="start">First description</text>
+<path d="M364.3 208H500.8" stroke="#007466" stroke-width="6"/>
+<circle cx="415.0" cy="208" r="9" fill="#007466" stroke="white" stroke-width="2"/>
+<text x="805" y="214" font-size="18" font-weight="400" text-anchor="start">32.5  [22.75, 49]</text>
+<text x="32" y="268" font-size="18" font-weight="400" text-anchor="start">Recommended or first</text>
+<path d="M365.6 262H500.8" stroke="#007466" stroke-width="6"/>
+<circle cx="417.6" cy="262" r="9" fill="#007466" stroke="white" stroke-width="2"/>
+<text x="805" y="268" font-size="18" font-weight="400" text-anchor="start">33  [23, 49]</text>
+<text x="32" y="384" font-size="19" font-weight="700" text-anchor="start">First description versus entire response   /   188 shorter, 248 unchanged, 0 longer.</text>
+</g></svg>

@@ -1,0 +1,399 @@
+[
+  {
+    "id": "G01",
+    "description": "Platform A has the highest share.",
+    "domains": {
+      "A": [
+        80
+      ],
+      "B": [
+        50,
+        60,
+        90
+      ],
+      "C": [
+        40
+      ]
+    },
+    "description_constraints": [
+      {
+        "op": "argmax",
+        "fields": [
+          "A",
+          "B",
+          "C"
+        ],
+        "value": "A"
+      }
+    ],
+    "supplement": {
+      "text": "Accessible data table: A 80%, B 60%, C 40%.",
+      "facts": {
+        "A": 80,
+        "B": 60,
+        "C": 40
+      }
+    },
+    "tasks": [
+      {
+        "id": "T1",
+        "question": "Which platform has the highest share?",
+        "op": "argmax",
+        "fields": [
+          "A",
+          "B",
+          "C"
+        ]
+      },
+      {
+        "id": "T2",
+        "question": "What is the exact share of Platform B?",
+        "op": "lookup",
+        "fields": [
+          "B"
+        ]
+      }
+    ],
+    "conditions": [
+      {
+        "id": "C0",
+        "present": false,
+        "accessible": false
+      },
+      {
+        "id": "C1",
+        "present": true,
+        "accessible": true
+      }
+    ]
+  },
+  {
+    "id": "G02",
+    "description": "The workshop is on Friday in Room 2.",
+    "domains": {
+      "day": [
+        "Monday",
+        "Friday"
+      ],
+      "room": [
+        "Room 1",
+        "Room 2"
+      ],
+      "start": [
+        "14:00",
+        "15:00"
+      ]
+    },
+    "description_constraints": [
+      {
+        "op": "eq",
+        "field": "day",
+        "value": "Friday"
+      },
+      {
+        "op": "eq",
+        "field": "room",
+        "value": "Room 2"
+      }
+    ],
+    "supplement": {
+      "text": "Accessible schedule: Friday, Room 2, start 14:00.",
+      "facts": {
+        "day": "Friday",
+        "room": "Room 2",
+        "start": "14:00"
+      }
+    },
+    "tasks": [
+      {
+        "id": "T1",
+        "question": "On which day is the workshop?",
+        "op": "lookup",
+        "fields": [
+          "day"
+        ]
+      },
+      {
+        "id": "T2",
+        "question": "At what time does the workshop start?",
+        "op": "lookup",
+        "fields": [
+          "start"
+        ]
+      }
+    ],
+    "conditions": [
+      {
+        "id": "C0",
+        "present": false,
+        "accessible": false
+      },
+      {
+        "id": "C1",
+        "present": true,
+        "accessible": true
+      }
+    ]
+  },
+  {
+    "id": "G03",
+    "description": "Harbour Light is a painting by Mira Lin.",
+    "domains": {
+      "title": [
+        "Harbour Light",
+        "River Path"
+      ],
+      "artist": [
+        "Mira Lin",
+        "Noah Xu"
+      ],
+      "boat": [
+        "lower left",
+        "lower right"
+      ]
+    },
+    "description_constraints": [
+      {
+        "op": "eq",
+        "field": "title",
+        "value": "Harbour Light"
+      },
+      {
+        "op": "eq",
+        "field": "artist",
+        "value": "Mira Lin"
+      }
+    ],
+    "supplement": {
+      "text": "Accessible scene description: the boat is in the lower left of the picture.",
+      "facts": {
+        "boat": "lower left"
+      }
+    },
+    "tasks": [
+      {
+        "id": "T1",
+        "question": "What are the title and artist?",
+        "op": "lookup",
+        "fields": [
+          "title",
+          "artist"
+        ]
+      },
+      {
+        "id": "T2",
+        "question": "Where is the boat in the picture?",
+        "op": "lookup",
+        "fields": [
+          "boat"
+        ]
+      }
+    ],
+    "conditions": [
+      {
+        "id": "C0",
+        "present": false,
+        "accessible": false
+      },
+      {
+        "id": "C1",
+        "present": true,
+        "accessible": true
+      }
+    ]
+  },
+  {
+    "id": "G04",
+    "description": "Tuesday is rainy and Wednesday is sunny.",
+    "domains": {
+      "Tuesday_weather": [
+        "rainy",
+        "sunny"
+      ],
+      "Wednesday_weather": [
+        "rainy",
+        "sunny"
+      ],
+      "Tuesday_temperature": [
+        18,
+        20
+      ],
+      "Wednesday_temperature": [
+        21,
+        23
+      ]
+    },
+    "description_constraints": [
+      {
+        "op": "eq",
+        "field": "Tuesday_weather",
+        "value": "rainy"
+      },
+      {
+        "op": "eq",
+        "field": "Wednesday_weather",
+        "value": "sunny"
+      }
+    ],
+    "supplement": {
+      "text": "Accessible temperatures: Tuesday 18 C, Wednesday 21 C.",
+      "facts": {
+        "Tuesday_temperature": 18,
+        "Wednesday_temperature": 21
+      }
+    },
+    "tasks": [
+      {
+        "id": "T1",
+        "question": "What is the weather on Tuesday?",
+        "op": "lookup",
+        "fields": [
+          "Tuesday_weather"
+        ]
+      },
+      {
+        "id": "T2",
+        "question": "Which of these two days is dry?",
+        "op": "dry_days",
+        "fields": [
+          "Tuesday_weather",
+          "Wednesday_weather"
+        ]
+      }
+    ],
+    "conditions": [
+      {
+        "id": "C0",
+        "present": false,
+        "accessible": false
+      },
+      {
+        "id": "C1",
+        "present": true,
+        "accessible": true
+      }
+    ]
+  },
+  {
+    "id": "G05",
+    "description": "Values increase each month from January to March.",
+    "domains": {
+      "January": [
+        10,
+        15
+      ],
+      "February": [
+        5,
+        20,
+        30,
+        40
+      ],
+      "March": [
+        50,
+        55
+      ]
+    },
+    "description_constraints": [
+      {
+        "op": "ascending",
+        "fields": [
+          "January",
+          "February",
+          "March"
+        ]
+      }
+    ],
+    "supplement": {
+      "text": "Accessible endpoint table: January 10 units, March 50 units.",
+      "facts": {
+        "January": 10,
+        "March": 50
+      }
+    },
+    "tasks": [
+      {
+        "id": "T1",
+        "question": "Do the values rise each month?",
+        "op": "ascending",
+        "fields": [
+          "January",
+          "February",
+          "March"
+        ]
+      },
+      {
+        "id": "T2",
+        "question": "What is the exact February value?",
+        "op": "lookup",
+        "fields": [
+          "February"
+        ]
+      }
+    ],
+    "conditions": [
+      {
+        "id": "C0",
+        "present": false,
+        "accessible": false
+      },
+      {
+        "id": "C1",
+        "present": true,
+        "accessible": true
+      }
+    ]
+  },
+  {
+    "id": "G06",
+    "description": "The timetable lists services to North Pier and South Park.",
+    "domains": {
+      "North Pier": [
+        "09:10",
+        "09:40"
+      ],
+      "South Park": [
+        "10:00",
+        "10:30"
+      ]
+    },
+    "description_constraints": [],
+    "supplement": {
+      "text": "Timetable: North Pier 09:10, South Park 10:00.",
+      "facts": {
+        "North Pier": "09:10",
+        "South Park": "10:00"
+      }
+    },
+    "tasks": [
+      {
+        "id": "T1",
+        "question": "Which two destinations are listed?",
+        "op": "keys",
+        "fields": [
+          "North Pier",
+          "South Park"
+        ]
+      },
+      {
+        "id": "T2",
+        "question": "When does the service to North Pier depart?",
+        "op": "lookup",
+        "fields": [
+          "North Pier"
+        ]
+      }
+    ],
+    "conditions": [
+      {
+        "id": "C0",
+        "present": true,
+        "accessible": false
+      },
+      {
+        "id": "C1",
+        "present": true,
+        "accessible": true
+      }
+    ]
+  }
+]
